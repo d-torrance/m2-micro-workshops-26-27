@@ -2,7 +2,7 @@
 title: "Refactoring the Macaulay2 Engine II"
 order: 2
 date_display: "Monday–Friday, January 4–8, 2027"
-location: "Coda building, Atlanta, Georgia"
+location: "Atlanta, Georgia"
 host: "Georgia Institute of Technology"
 funding: "Simons Foundation, Scientific Software Research Faculty Award SFI-MPS-SSRFA-00012695"
 registration:
@@ -40,11 +40,7 @@ Each day, Monday through Friday, runs from 9 a.m. to 5 p.m.:
 We'll likely go to lunch together. Participants pay for their own lunch; funded
 participants traveling from out of town receive a per diem to cover meals.
 
-## Travel and lodging
-
-If your airfare or lodging (or both) is being funded, don't book it yourself — Georgia
-Tech staff will make those arrangements for you. Further details will be posted closer
-to the workshop.
+## Venue
 
 The workshop is held at [Coda](https://coda.gatech.edu/find-us), 756 West Peachtree
 Street NW, in Technology Square in Midtown Atlanta, just east of the main Georgia Tech
@@ -53,6 +49,12 @@ has more on getting around.
 
 Coda is a controlled-access building, so participants will need to be escorted in.
 Details on how this will work will be posted closer to the workshop.
+
+## Travel and lodging
+
+If your airfare or lodging (or both) is being funded, don't book it yourself — Georgia
+Tech staff will make those arrangements for you. Further details will be posted closer
+to the workshop.
 
 Fly into Hartsfield–Jackson Atlanta International Airport (ATL). The easiest way from
 there to Coda is MARTA, Atlanta's rail system: the Airport station is at the north end

@@ -21,7 +21,7 @@ are interested in taking part, get in touch with the [organizers](#organizers).
 {% for w in workshops %}
   <li class="workshop-card">
     <h3><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h3>
-    <p class="workshop-meta">{{ w.date_display }} &middot; {{ w.location }}</p>
+    <p class="workshop-meta">{{ w.date_display }} &middot; {% if w.host %}{{ w.host }}, {% endif %}{{ w.location }}</p>
     <p class="workshop-blurb">{{ w.blurb }}</p>
   </li>
 {% endfor %}
