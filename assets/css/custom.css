@@ -7,6 +7,7 @@
  *   ink    #1C2A2A  body text
  *   deep   #0B3B3A  navbar
  *   rule   #E4EBEA  hairlines and card borders
+ *   stripe #F4F7F7  alternate table rows
  */
 
 :root {
@@ -17,6 +18,7 @@
   --m2-muted: #5A6E6E;
   --m2-rule: #E4EBEA;
   --m2-surface: #FFFFFF;
+  --m2-stripe: #F4F7F7;
 }
 
 /* ---------- Typography ---------- */
@@ -136,6 +138,23 @@ h1, h2, h3, h4,
   font-size: 0.95rem;
 }
 
+/* ---------- Tables ---------- */
+
+/* The theme hard-codes white rows and grey borders, which clash with dark mode. */
+table tr {
+  border-top: 1px solid var(--m2-rule);
+  background-color: var(--m2-surface);
+}
+
+table tr:nth-child(2n) {
+  background-color: var(--m2-stripe);
+}
+
+table tr th,
+table tr td {
+  border: 1px solid var(--m2-rule);
+}
+
 /* ---------- Motion / dark mode ---------- */
 
 @media (prefers-reduced-motion: reduce) {
@@ -153,6 +172,7 @@ h1, h2, h3, h4,
     --m2-muted: #9AB0AF;
     --m2-rule: #22322F;
     --m2-surface: #16211F;
+    --m2-stripe: #1B2826;
   }
 
   body {
