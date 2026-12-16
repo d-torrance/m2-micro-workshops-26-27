@@ -24,7 +24,8 @@ A day-by-day schedule will be posted closer to the workshop.
 
 ## Venue
 
-The workshop is held at [Coda](https://coda.gatech.edu/find-us), 756 West Peachtree
+The workshop is held in the 9th Floor Atrium Space (E0920) of
+[Coda](https://coda.gatech.edu/find-us), 756 West Peachtree
 Street NW, in Technology Square in Midtown Atlanta, just east of the main Georgia Tech
 campus. Georgia Tech's [directions to campus](https://www.gatech.edu/about/visit) page
 has more on getting around.
