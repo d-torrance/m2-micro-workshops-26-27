@@ -48,8 +48,9 @@ Street NW, in Technology Square in Midtown Atlanta, just east of the main Georgi
 campus. Georgia Tech's [directions to campus](https://www.gatech.edu/about/visit) page
 has more on getting around.
 
-Coda is a controlled-access building, so participants will need to be escorted in.
-Details on how this will work will be posted closer to the workshop.
+Coda is a controlled-access building, and only a BuzzCard (Georgia Tech's ID card) with
+access to the upper floors will get you upstairs. Participants who aren't local will need
+to be escorted up by a local participant who has one.
 
 ## Travel and lodging
 
