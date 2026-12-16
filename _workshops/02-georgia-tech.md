@@ -55,8 +55,8 @@ to be escorted up by a local participant who has one.
 ## Travel and lodging
 
 If your airfare or lodging (or both) is being funded, don't book it yourself — Georgia
-Tech staff will make those arrangements for you. Further details will be posted closer
-to the workshop.
+Tech staff will make those arrangements for you. Participants will stay at
+[The Georgian Terrace](https://www.thegeorgianterrace.com/).
 
 Fly into Hartsfield–Jackson Atlanta International Airport (ATL). The easiest way from
 there to Coda is MARTA, Atlanta's rail system: the Airport station is at the north end
@@ -65,8 +65,7 @@ north from there to North Avenue station, about 20 minutes away with no transfer
 From North Avenue station, Coda is a short walk north up West Peachtree Street.
 
 Taxis and rideshares (Uber, Lyft) are also available at the airport; the drive is about
-12 miles and takes 20–30 minutes, longer at rush hour. Parking details for those who
-drive will be announced closer to the workshop.
+12 miles and takes 20–30 minutes, longer at rush hour.
 
 ## Registration
 
