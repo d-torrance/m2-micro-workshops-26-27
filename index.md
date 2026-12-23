@@ -16,7 +16,7 @@ are interested in taking part, get in touch with the [organizers](#organizers).
 
 <h2 id="workshops">Workshops</h2>
 
-{% assign workshops = site.workshops | sort: "order" %}
+{% assign workshops = site.workshops | sort: "order" | reverse %}
 <ul class="workshop-list">
 {% for w in workshops %}
   <li class="workshop-card">
