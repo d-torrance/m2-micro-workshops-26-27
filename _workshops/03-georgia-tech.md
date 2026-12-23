@@ -1,12 +1,12 @@
 ---
-title: "Topic to be announced"
+title: "Macaulay2 Tutorials"
 order: 3
 date_display: "Friday–Sunday, February 26–28, 2027"
 location: "Atlanta, Georgia"
 host: "Georgia Institute of Technology"
 funding: "Simons Foundation, Scientific Software Research Faculty Award SFI-MPS-SSRFA-00012695"
 registration:
-blurb: "Three days of work on Macaulay2 internals, immediately following the Macaulay2 workshop at Auburn."
+blurb: "Two and a half days of work on Macaulay2 tutorials, immediately following the Macaulay2 workshop at Auburn."
 ---
 
 ## Overview
@@ -14,13 +14,42 @@ blurb: "Three days of work on Macaulay2 internals, immediately following the Mac
 This workshop runs immediately after
 [Macaulay2 at Auburn 2027](https://johndcobb.github.io/organizing/M2atAuburn/)
 (February 22–25), so participants who fly into Atlanta for Auburn can stay on for a few
-more days and work on the internals of Macaulay2.
+more days and work on Macaulay2 tutorials.
 
-The topic will be announced closer to the workshop.
+For most people, a tutorial is where their first serious work with Macaulay2 starts.
+Reference documentation tells you what a single function does. A good tutorial shows
+how the pieces fit together to answer an actual mathematical question: how to set up a
+ring, build an ideal or a module, run a computation, and make sense of the output. It's
+often what makes the difference between someone giving up after an afternoon and
+someone who keeps using the system in their research.
+
+Macaulay2 ships with a number of tutorials, but some were written for much older
+versions of the system, and many important topics have none. Over the workshop we'll
+review and update the existing tutorials and write new ones, so that newcomers have a
+clearer path from installing Macaulay2 to using it in their own work.
+
+The timing is deliberate. Coming straight from a week at Auburn, participants will have
+fresh memories of what was hard to learn, what questions kept coming up, and which
+examples actually helped. That's exactly the experience a good tutorial needs.
 
 ## Schedule
 
-A day-by-day schedule will be posted closer to the workshop.
+Friday and Saturday run from 9 a.m. to 5 p.m.:
+
+| Time          | Activity       |
+|---------------|----------------|
+| 9:00–10:30    | Work session   |
+| 10:30–11:00   | Coffee break   |
+| 11:00–12:00   | Work session   |
+| 12:00–1:00    | Lunch          |
+| 1:00–3:00     | Work session   |
+| 3:00–3:30     | Coffee break   |
+| 3:30–5:00     | Work session   |
+
+Sunday follows the same schedule through the morning, and the workshop ends at lunch.
+
+We'll likely go to lunch together. Participants pay for their own lunch; funded
+participants traveling from out of town receive a per diem to cover meals.
 
 ## Venue
 
